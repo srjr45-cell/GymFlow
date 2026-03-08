@@ -1,0 +1,5 @@
+{
+  "name": "GymFlow - Controle de Frequência",
+  "description": "Sistema de gestão de frequência horária para academias com relatórios estatísticos diários e mensais.",
+  "requestFramePermissions": []
+}
